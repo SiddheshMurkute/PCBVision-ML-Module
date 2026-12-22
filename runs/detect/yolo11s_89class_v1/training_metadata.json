@@ -1,0 +1,65 @@
+{
+    "project": "PCBVISION",
+    "task": "Embedded XAI-Based Automated Optical Inspection",
+    "model": {
+        "architecture": "YOLO11s",
+        "weights": "yolo11s.pt",
+        "classes": 89,
+        "parameters": 9462235
+    },
+    "dataset": {
+        "path": "D:\\Projects\\PCBVision\\processed_data\\PCBVISION_FINAL_DATASET",
+        "yaml": "D:\\Projects\\PCBVision\\processed_data\\PCBVISION_FINAL_DATASET\\data.yaml",
+        "train_images": 7056,
+        "val_images": 882,
+        "test_images": 882,
+        "total_images": 8820,
+        "total_annotations": 109643,
+        "classes": 89
+    },
+    "training": {
+        "epochs_configured": 100,
+        "epochs_completed": 100,
+        "image_size": 640,
+        "batch_size": 4,
+        "patience": 30,
+        "workers": 2,
+        "device": "NVIDIA GeForce RTX 2050",
+        "vram_gb": 4.0,
+        "amp": true,
+        "optimizer": "auto",
+        "seed": 42
+    },
+    "results": {
+        "best_precision": 0.8961,
+        "best_precision_epoch": 83,
+        "best_recall": 0.8385,
+        "best_recall_epoch": 91,
+        "best_map50": 0.8589,
+        "best_map50_epoch": 91,
+        "best_map50_95": 0.6494,
+        "best_map50_95_epoch": 99,
+        "final_precision": 0.852,
+        "final_recall": 0.8259,
+        "final_map50": 0.8569,
+        "final_map50_95": 0.6481
+    },
+    "loss": {
+        "box_loss_initial": 1.6025,
+        "box_loss_final": 0.8471,
+        "class_loss_initial": 2.8423,
+        "class_loss_final": 0.4143,
+        "dfl_loss_initial": 1.3748,
+        "dfl_loss_final": 0.9534
+    },
+    "weights": {
+        "best": "D:\\Projects\\PCBVision\\runs\\detect\\yolo11s_89class_v1\\weights\\best.pt",
+        "last": "D:\\Projects\\PCBVision\\runs\\detect\\yolo11s_89class_v1\\weights\\last.pt"
+    },
+    "status": {
+        "training_completed": true,
+        "test_evaluation_completed": false,
+        "inference_completed": false
+    },
+    "generated_at": "2026-09-22T19:44:21"
+}

@@ -1,0 +1,18 @@
+{
+    "model": "YOLO11s",
+    "num_classes": 89,
+    "test_images": 882,
+    "test_annotations": 9345,
+    "image_size": 640,
+    "batch_size": 4,
+    "precision": 0.894633307980893,
+    "recall": 0.7896142146655449,
+    "mAP50": 0.857544102619268,
+    "mAP50-95": 0.6621389854544206,
+    "mAP75": 0.7318813875911852,
+    "preprocess_ms_per_image": 1.5840607709486947,
+    "inference_ms_per_image": 16.038751587297973,
+    "postprocess_ms_per_image": 1.5373934240472855,
+    "total_ms_per_image": 19.160205782293954,
+    "estimated_fps": 52.19150625846123
+}

@@ -1,0 +1,8 @@
+statistic,value
+Total bounding boxes,9345.0
+Mean width (pixels @ 640),61.78686261809498
+Median width (pixels @ 640),20.227062499999988
+Mean height (pixels @ 640),64.37077770264285
+Median height (pixels @ 640),20.625
+Mean area (pixels² @ 640),17461.903599366095
+Median area (pixels² @ 640),341.40625

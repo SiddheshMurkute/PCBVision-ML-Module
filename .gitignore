@@ -31,12 +31,6 @@ test/
 *.engine
 *.tflite
 
-# Training runs and generated outputs
-runs/
-outputs/
-wandb/
-mlruns/
-
 # Cache
 .cache/
 *.cache
@@ -73,9 +67,6 @@ dataset/
 *.pt
 *.pth
 
-# Training outputs
-runs/
-outputs/
 
 # Python environment
 venv/

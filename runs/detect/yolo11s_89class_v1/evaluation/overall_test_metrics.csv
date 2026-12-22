@@ -1,0 +1,2 @@
+model,num_classes,test_images,test_annotations,image_size,batch_size,precision,recall,mAP50,mAP50-95,mAP75,preprocess_ms_per_image,inference_ms_per_image,postprocess_ms_per_image,total_ms_per_image,estimated_fps
+YOLO11s,89,882,9345,640,4,0.894633307980893,0.7896142146655449,0.857544102619268,0.6621389854544206,0.7318813875911852,1.5840607709486947,16.038751587297973,1.5373934240472855,19.160205782293954,52.19150625846123

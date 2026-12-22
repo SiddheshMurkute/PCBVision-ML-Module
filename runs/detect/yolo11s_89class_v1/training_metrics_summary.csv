@@ -1,0 +1,5 @@
+metric,best_epoch,best_value
+Precision,83,0.89609
+Recall,91,0.83853
+mAP50,91,0.85891
+mAP50-95,99,0.64943
