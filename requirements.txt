@@ -1,0 +1,24 @@
+# YOLO object detection
+ultralytics
+
+# Deep learning
+torch
+torchvision
+
+# Image processing
+opencv-python
+Pillow
+
+# Data processing
+numpy
+pandas
+
+# Visualisation
+matplotlib
+
+# Machine learning evaluation
+scikit-learn
+
+# Utilities
+PyYAML
+tqdm

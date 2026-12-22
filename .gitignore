@@ -1,0 +1,83 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset - Do not upload
+datasets/
+dataset/
+data/
+train/
+valid/
+test/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Training runs and generated outputs
+runs/
+outputs/
+wandb/
+mlruns/
+
+# Cache
+.cache/
+*.cache
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# PCBVision datasets
+processed_data/
+datasets/
+dataset/
+
+# Model weights
+*.pt
+*.pth
+
+# Training outputs
+runs/
+outputs/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
